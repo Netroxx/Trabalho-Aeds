@@ -1,0 +1,13 @@
+# Objetos e arquivos temporários de compilação
+*.o
+*.obj
+*.d
+*.depend
+*.layout
+bin/
+obj/
+.ccls-cache/
+.cache/
+
+# Arquivos binários de dados gerados em execução
+*.bin
